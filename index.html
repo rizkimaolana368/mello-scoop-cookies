@@ -1,0 +1,1630 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mello! Scoop Cookies | A Little Scoop of Happiness</title>
+<meta name="description" content="Mello! Scoop Cookies. Cookie cup dengan scoop lumer, empat varian rasa: Original, Red Velvet, Matcha, dan Dark Choco.">
+<meta name="theme-color" content="#633A2B">
+<link rel="icon" type="image/png" href="./logo-mello.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --cream:#F6F2EB;
+  --brown:#633A2B;
+  --caramel:#D99C59;
+  --matcha:#78934F;
+  --red:#B84C53;
+  --choc:#49271E;
+  --white:#FFFFFF;
+  --line:#E6DACB;
+  --soft:#FBF8F3;
+  --muted:#8C7163;
+  --shadow:0 14px 34px rgba(73,39,30,.10);
+  --shadow-sm:0 4px 14px rgba(73,39,30,.08);
+  --r:20px;
+}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+html{scroll-behavior:smooth}
+body{margin:0;min-height:100vh;background:var(--cream);color:var(--choc);font-family:'Plus Jakarta Sans',system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;line-height:1.55;-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}
+a{color:inherit}
+h1,h2,h3{font-family:'Fraunces',Georgia,serif;line-height:1.15;margin:0;color:var(--brown)}
+h1{font-size:clamp(30px,5vw,46px)}
+h2{font-size:clamp(24px,3.6vw,34px)}
+h3{font-size:20px}
+p{margin:0}
+button,input,select,textarea{font:inherit}
+.wrap{max-width:1180px;margin:0 auto;padding:0 18px}
+.wrap.narrow{max-width:640px}
+.section{padding:52px 0}
+.section-alt{background:var(--soft);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.eyebrow{font-size:12px;font-weight:800;letter-spacing:.18em;text-transform:uppercase;color:#b87a3c}
+.muted{color:var(--muted)}
+.small{font-size:13px}
+.center{text-align:center}
+.mt{margin-top:18px}
+.row-between{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}
+.row-gap{display:flex;gap:10px;flex-wrap:wrap;margin-top:10px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border:0;border-radius:999px;padding:13px 22px;font-weight:700;font-size:15px;cursor:pointer;text-decoration:none;transition:transform .15s,background .2s,box-shadow .2s;white-space:nowrap}
+.btn:hover{transform:translateY(-1px)}
+.btn:focus-visible,.stepper button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid rgba(217,156,89,.55);outline-offset:2px}
+.btn:disabled{opacity:.5;cursor:not-allowed;transform:none}
+.btn-block{width:100%}
+.btn-brown{background:var(--brown);color:var(--cream);box-shadow:0 10px 22px rgba(99,58,43,.25)}
+.btn-brown:hover{background:var(--choc)}
+.btn-red{background:var(--red);color:#fff;box-shadow:0 10px 22px rgba(184,76,83,.28)}
+.btn-red:hover{background:#9c3d43}
+.btn-ghost{background:#fff;color:var(--brown);border:1.5px solid var(--line)}
+.btn-ghost:hover{border-color:var(--caramel)}
+.btn-sm{padding:8px 14px;font-size:13px}
+.btn-danger{background:#fff;color:var(--red);border:1.5px solid #efc9cc}
+.btn-danger:hover{background:#fdf1f2}
+.btn-link{background:none;border:0;cursor:pointer;width:100%;text-align:left;font-weight:600;padding:11px 14px;border-radius:12px;color:#ecdfd0}
+.btn-link:hover{background:rgba(255,255,255,.08)}
+.card{background:#fff;border:1px solid var(--line);border-radius:var(--r);box-shadow:var(--shadow-sm);padding:20px}
+.badge{display:inline-block;border-radius:999px;padding:4px 10px;font-size:12px;font-weight:700;white-space:nowrap}
+.b-brown{background:#f1e4d6;color:var(--brown)}
+.b-ok{background:#e4edd9;color:#44592a}
+.b-warn{background:#f8e7c8;color:#8a5a12}
+.b-bad{background:#f6dadc;color:#8e2f36}
+.b-gray{background:#ece7e1;color:#6b5a50}
+.field{width:100%;border:1.5px solid var(--line);background:var(--soft);border-radius:14px;padding:11px 14px;color:var(--choc);outline:none;transition:border .2s,box-shadow .2s,background .2s}
+.field:focus{border-color:var(--caramel);box-shadow:0 0 0 4px rgba(217,156,89,.18);background:#fff}
+.field.narrow{max-width:220px}
+textarea.field{resize:vertical}
+label.lbl,.lbl{display:block;font-weight:700;font-size:14px;margin-bottom:6px;color:var(--brown)}
+.form-stack{display:flex;flex-direction:column;gap:16px}
+.two{display:grid;gap:14px;grid-template-columns:1fr}
+.check{display:flex;gap:10px;align-items:center;font-weight:600;cursor:pointer}
+.check input{width:18px;height:18px;accent-color:var(--red)}
+.err{color:var(--red);font-weight:700;font-size:14px}
+.warn-note{background:#fdf1dc;color:#7a4e12;border-radius:12px;padding:10px 12px;font-size:14px}
+.note{font-size:13px;color:var(--muted);background:var(--soft);border:1px dashed var(--line);border-radius:14px;padding:12px}
+
+/* ---------- HEADER ---------- */
+.topbar{position:sticky;top:0;z-index:50;background:rgba(246,242,235,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.topbar .wrap{display:flex;align-items:center;justify-content:space-between;height:74px;gap:12px}
+.brand img{height:50px;width:auto}
+.nav{display:none;gap:24px;font-weight:700;font-size:15px}
+.nav a{text-decoration:none;color:var(--brown);padding:6px 0;border-bottom:2px solid transparent}
+.nav a:hover,.nav a.on{border-color:var(--caramel)}
+.hdr-actions{display:flex;align-items:center;gap:10px}
+.menu-btn{width:44px;height:44px;border-radius:50%;border:1.5px solid var(--line);background:#fff;color:var(--brown);font-size:20px;cursor:pointer}
+.mnav{display:none;border-top:1px solid var(--line);background:var(--cream)}
+.mnav.open{display:block}
+.mnav a{display:block;padding:15px 18px;text-decoration:none;font-weight:700;color:var(--brown);border-bottom:1px solid var(--line)}
+.mnav a.on{color:#b87a3c}
+@media(min-width:900px){.nav{display:flex}.menu-btn{display:none}.mnav{display:none!important}}
+
+/* ---------- HERO ---------- */
+.hero{position:relative;overflow:hidden;padding:40px 0 56px;background:radial-gradient(circle at 88% 18%,rgba(217,156,89,.26),transparent 42%),radial-gradient(circle at 8% 88%,rgba(120,147,79,.16),transparent 38%),var(--cream)}
+.hero-grid{display:grid;gap:34px;align-items:center}
+.hero h1{margin-top:12px}
+.hero h1 em{font-style:normal;color:var(--red)}
+.hero .lead{margin-top:16px;font-size:17px;max-width:540px;color:#5e4336}
+.hero-cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}
+.chips span{background:#fff;border:1px solid var(--line);border-radius:999px;padding:7px 13px;font-size:13px;font-weight:700;color:var(--brown)}
+.hero-art{display:flex;justify-content:center}
+.hero-photo{width:min(440px,92%);aspect-ratio:4/5;object-fit:cover;border-radius:28px;border:6px solid #fff;box-shadow:var(--shadow);animation:float 6s ease-in-out infinite}
+.hero-logo{width:min(460px,92%);height:auto;filter:drop-shadow(0 18px 26px rgba(73,39,30,.18));animation:float 6s ease-in-out infinite}
+@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-10px)}}
+@media (prefers-reduced-motion:reduce){.hero-logo,.hero-photo{animation:none}html{scroll-behavior:auto}}
+@media(min-width:900px){.hero{padding:72px 0 92px}.hero-grid{grid-template-columns:1.05fr .95fr}}
+
+/* ---------- SECTION HEAD ---------- */
+.sec-head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:14px;margin-bottom:26px}
+.sec-head p{margin-top:8px;color:var(--muted);max-width:560px}
+.page-head{padding:44px 0 16px}
+.page-head p.lead{margin-top:12px;color:#5e4336;max-width:640px;font-size:17px}
+
+/* ---------- PRODUCTS ---------- */
+.pgrid{display:grid;gap:18px;grid-template-columns:1fr 1fr}
+@media(min-width:960px){.pgrid{grid-template-columns:repeat(4,1fr)}}
+.pcard{background:#fff;border:1px solid var(--line);border-radius:var(--r);overflow:hidden;box-shadow:var(--shadow-sm);display:flex;flex-direction:column;position:relative}
+.pcard::before{content:"";display:block;height:6px;background:var(--tone,#D99C59)}
+.pcard .ph{aspect-ratio:4/5;background:var(--soft);overflow:hidden}
+.pcard .ph img{width:100%;height:100%;object-fit:cover}
+.pcard .bd{padding:16px;display:flex;flex-direction:column;gap:10px;flex:1}
+.pcard h3{font-size:21px}
+.price{font-family:'Fraunces',Georgia,serif;font-weight:800;font-size:22px;color:var(--red)}
+.stepper{display:inline-flex;align-items:center;border:1.5px solid var(--line);border-radius:999px;overflow:hidden;background:#fff}
+.stepper button{width:40px;height:40px;border:0;background:var(--soft);font-size:20px;font-weight:800;color:var(--brown);cursor:pointer}
+.stepper button:hover:not(:disabled){background:#f3e8da}
+.stepper button:disabled{opacity:.35;cursor:not-allowed}
+.stepper span{min-width:44px;text-align:center;font-weight:800}
+.feat{display:grid;gap:16px;grid-template-columns:1fr}
+@media(min-width:720px){.feat{grid-template-columns:repeat(3,1fr)}}
+.feat .card{padding:24px}
+.feat .ico{width:48px;height:48px;border-radius:16px;display:grid;place-items:center;font-size:22px;background:#f1e4d6;margin-bottom:12px}
+.cta{padding:20px 0 60px}
+.cta-box{background:var(--brown);color:var(--cream);border-radius:28px;padding:30px;display:flex;flex-direction:column;gap:18px;align-items:flex-start;box-shadow:var(--shadow)}
+.cta-box h2{color:var(--cream)}
+.cta-box p{margin-top:8px;color:#e9dccd;max-width:560px}
+@media(min-width:720px){.cta-box{flex-direction:row;align-items:center;justify-content:space-between;padding:38px}}
+.story{display:grid;gap:30px;align-items:center}
+@media(min-width:900px){.story{grid-template-columns:1fr 1fr}}
+.story p+p{margin-top:14px}
+.story p{color:#5e4336;font-size:16px}
+.badge-since{display:inline-block;margin-top:18px;border:2px dashed var(--caramel);border-radius:999px;padding:8px 18px;font-weight:800;color:var(--brown);letter-spacing:.08em}
+.story-img{background:#fff;border:1px solid var(--line);border-radius:28px;padding:30px;box-shadow:var(--shadow);display:flex;justify-content:center}
+.story-img img{width:min(360px,100%)}
+
+/* ---------- PESAN ---------- */
+.pesan-grid{display:grid;gap:26px;padding-bottom:60px}
+@media(min-width:960px){.pesan-grid{grid-template-columns:1fr 440px;align-items:start}}
+.picks{display:grid;gap:12px}
+.pick{display:grid;grid-template-columns:76px 1fr auto;gap:14px;align-items:center;background:#fff;border:1px solid var(--line);border-left:6px solid var(--tone,#D99C59);border-radius:18px;padding:12px;box-shadow:var(--shadow-sm)}
+.pick img{width:76px;height:94px;object-fit:cover;border-radius:12px;background:var(--soft)}
+.pick h3{font-size:19px;margin-bottom:2px}
+.pick .price{font-size:19px;margin:2px 0 6px}
+.radios{display:grid;gap:10px}
+.radio-card{display:flex;gap:12px;align-items:flex-start;border:1.5px solid var(--line);border-radius:16px;padding:12px 14px;cursor:pointer;background:#fff;transition:border .2s,background .2s}
+.radio-card:has(input:checked){border-color:var(--caramel);background:#fdf6ec}
+.radio-card input{margin-top:4px;accent-color:var(--red);width:18px;height:18px}
+.radio-card span{display:flex;flex-direction:column}
+.radio-card small{color:var(--muted);font-size:13px}
+#summary{background:var(--soft);border:1px dashed #d8c7b2;border-radius:18px;padding:16px}
+.sum-title{font-size:21px;margin-bottom:8px}
+.sum-list{list-style:none;padding:0;margin:0 0 6px;display:grid;gap:8px}
+.sum-list li{display:flex;justify-content:space-between;gap:10px;font-size:15px}
+.sum-row{display:flex;justify-content:space-between;color:var(--muted);font-size:14px;margin-top:10px}
+.sum-total{display:flex;justify-content:space-between;align-items:center;margin-top:14px;padding:14px 16px;border-radius:16px;background:var(--brown);color:var(--cream);font-weight:800}
+.sum-total b{font-family:'Fraunces',Georgia,serif;font-size:23px}
+
+/* ---------- KONFIRMASI ---------- */
+.inv-box{border:2px dashed var(--caramel);border-radius:18px;padding:16px;text-align:center;background:#fffaf2}
+.inv-box code{font-size:clamp(18px,3.6vw,24px);font-weight:800;color:var(--red);letter-spacing:.04em;word-break:break-all}
+.kv{display:grid;gap:10px;margin-top:6px}
+.kv div{display:flex;justify-content:space-between;gap:14px;font-size:15px;border-bottom:1px solid var(--line);padding-bottom:8px}
+.kv div span:first-child{color:var(--muted)}
+.kv div span:last-child{text-align:right;font-weight:700}
+.banks{display:grid;gap:10px;margin-top:12px}
+.bank{border:1px solid var(--line);border-radius:14px;padding:12px 14px;background:#fff;display:grid;gap:2px}
+.bank b{color:var(--brown)}
+.bank span{font-weight:700;font-size:17px;letter-spacing:.02em}
+.qris{max-width:300px;width:100%;border-radius:18px;margin:14px auto;border:1px solid var(--line);background:#fff}
+
+/* ---------- FOOTER ---------- */
+.footer{background:var(--choc);color:#ecdfd0;padding:44px 0 26px;margin-top:20px}
+.footer-grid{display:grid;gap:28px}
+@media(min-width:800px){.footer-grid{grid-template-columns:1.2fr 1fr 1fr}}
+.footer h3{color:#fff;font-size:18px;margin-bottom:10px}
+.footer a{color:#ecdfd0;text-decoration:none}
+.footer a:hover{color:#fff;text-decoration:underline}
+.footer .flogo{background:#fff;border-radius:18px;padding:10px 14px;display:inline-block}
+.footer .flogo img{height:64px;width:auto}
+.footer-bottom{margin-top:30px;border-top:1px solid rgba(255,255,255,.12);padding-top:18px;font-size:13px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+
+/* ---------- KONTAK ---------- */
+.kgrid{display:grid;gap:16px;grid-template-columns:1fr}
+@media(min-width:720px){.kgrid{grid-template-columns:repeat(3,1fr)}}
+.kcard{display:flex;flex-direction:column;gap:6px;text-decoration:none;color:var(--choc);transition:transform .15s,border-color .2s}
+.kcard:hover{transform:translateY(-2px);border-color:var(--caramel)}
+.kcard .ico{font-size:26px}
+.kcard b{font-size:17px;color:var(--brown)}
+.kcard span{color:var(--muted);font-size:14px}
+
+/* ---------- LOGIN ---------- */
+.login-wrap{min-height:100vh;display:grid;place-items:center;padding:24px 16px;background:radial-gradient(circle at 80% 10%,rgba(217,156,89,.25),transparent 40%),var(--cream)}
+.login-card{width:min(420px,100%);padding:28px;box-shadow:var(--shadow)}
+.login-logo{width:200px;margin:0 auto 6px}
+.login-card .form-stack{margin-top:18px}
+.login-card .note{margin-top:16px}
+
+/* ---------- ADMIN ---------- */
+.admin{display:grid;min-height:100vh}
+@media(min-width:960px){.admin{grid-template-columns:250px 1fr}}
+.aside{background:var(--choc);color:#ecdfd0;padding:16px;display:flex;flex-direction:column;gap:14px}
+@media(min-width:960px){.aside{position:sticky;top:0;height:100vh;overflow-y:auto}}
+.brand-a{display:flex;align-items:center;gap:10px;background:#fff;border-radius:16px;padding:10px 12px}
+.brand-a img{height:42px;width:auto}
+.brand-a b{display:block;color:var(--brown);font-size:15px}
+.brand-a small{color:var(--muted);font-size:12px}
+.anav{display:flex;gap:6px;overflow-x:auto;padding-bottom:4px}
+@media(min-width:960px){.anav{flex-direction:column;overflow:visible}}
+.alink{display:flex;align-items:center;padding:11px 14px;border-radius:12px;color:#ecdfd0;text-decoration:none;font-weight:700;font-size:15px;white-space:nowrap}
+.alink:hover{background:rgba(255,255,255,.08)}
+.alink.on{background:var(--caramel);color:var(--choc)}
+.aside-foot{display:flex;flex-direction:column;gap:4px}
+.aside-foot .small{color:#bda894;padding:8px 14px 0}
+.main{padding:22px 16px 60px;min-width:0;background:var(--cream)}
+@media(min-width:960px){.main{padding:30px 36px}}
+.ahead{margin-bottom:20px}
+.ahead p.muted{margin-top:6px}
+.ahead .eyebrow{color:#b87a3c}
+.toolbar{display:flex;flex-wrap:wrap;gap:12px;align-items:flex-end;justify-content:space-between;margin-bottom:16px}
+.kpis{display:grid;gap:14px;grid-template-columns:1fr 1fr;margin-bottom:18px}
+@media(min-width:960px){.kpis{grid-template-columns:repeat(4,1fr)}}
+.kpi small{display:block;color:var(--muted);font-size:13px;font-weight:700}
+.kpi b{display:block;font-family:'Fraunces',Georgia,serif;font-size:clamp(20px,2.6vw,27px);color:var(--brown);margin-top:6px;word-break:break-word}
+.two-col{display:grid;gap:18px;grid-template-columns:1fr}
+@media(min-width:960px){.two-col{grid-template-columns:1fr 1fr}}
+.bar-row{margin-bottom:14px}
+.bar{height:12px;border-radius:99px;background:#efe6da;overflow:hidden;margin-top:6px}
+.bar i{display:block;height:100%;background:linear-gradient(90deg,var(--caramel),var(--red));border-radius:99px}
+.plain{list-style:none;padding:0;margin:10px 0 0;display:grid;gap:10px}
+.plain li{display:flex;justify-content:space-between;align-items:center;gap:10px;border-bottom:1px solid var(--line);padding-bottom:10px;flex-wrap:wrap}
+.table-wrap{overflow-x:auto;border-radius:var(--r);border:1px solid var(--line);background:#fff}
+table{width:100%;border-collapse:collapse;font-size:14px}
+th,td{padding:12px 14px;border-bottom:1px solid var(--line);text-align:left;vertical-align:middle}
+th{background:var(--soft);font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);white-space:nowrap}
+tr:last-child td{border-bottom:0}
+td.actions{white-space:nowrap}
+td.small{font-size:13px}
+code{background:#f3ebe1;border-radius:8px;padding:2px 6px;font-size:13px;color:var(--brown)}
+.thumb{width:52px;height:64px;object-fit:cover;border-radius:10px;background:var(--soft)}
+.calc{background:var(--soft);border:1px solid var(--line);border-radius:16px;padding:14px}
+.calc-row{display:flex;justify-content:space-between;gap:10px;padding:7px 0;border-bottom:1px dashed var(--line);font-size:15px}
+.calc-row.total{font-weight:800;color:var(--brown)}
+.calc-row .neg{color:var(--red)}
+.hb-sub{font-weight:700;white-space:nowrap}
+.qris-preview{max-width:240px;border-radius:14px;border:1px solid var(--line);margin-top:10px}
+
+/* ---------- MODAL & TOAST ---------- */
+.modal-bg{position:fixed;inset:0;background:rgba(73,39,30,.45);display:none;align-items:center;justify-content:center;padding:16px;z-index:100}
+.modal-bg.open{display:flex}
+.modal{background:#fff;border-radius:24px;padding:24px;max-width:520px;width:100%;max-height:90vh;overflow:auto;box-shadow:0 30px 60px rgba(0,0,0,.25)}
+.modal-head{display:flex;justify-content:space-between;align-items:center;margin-bottom:16px;gap:12px}
+.modal-head .x{width:38px;height:38px;border-radius:50%;border:1px solid var(--line);background:var(--soft);font-size:22px;cursor:pointer;color:var(--brown)}
+.modal-actions{display:flex;gap:10px;justify-content:flex-end;flex-wrap:wrap}
+#toast{position:fixed;left:50%;bottom:24px;transform:translate(-50%,20px);background:var(--choc);color:var(--cream);padding:13px 20px;border-radius:999px;font-weight:700;font-size:14px;box-shadow:0 14px 30px rgba(0,0,0,.25);opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:200;max-width:92vw;text-align:center}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+</style>
+</head>
+<body>
+<div id="app"></div>
+<div class="modal-bg" id="modalBg"><div id="modal" role="dialog" aria-modal="true"></div></div>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(() => {
+'use strict';
+
+/* =====================================================
+   KONFIGURASI BRAND & ADMIN
+   ===================================================== */
+const BRAND = {
+  nama: 'Mello! Scoop Cookies',
+  tagline: 'A LITTLE SCOOP OF HAPPINESS',
+  ig: 'MELLOSCOOPS.ID',
+  igUrl: 'https://instagram.com/melloscoops.id',
+  waTampil: '0815-7444-1528',
+  wa: '6281574441528',
+  email: 'nurrahmafauziah33@gmail.com'
+};
+// Login admin frontend. Ini BUKAN keamanan untuk penggunaan publik (lihat catatan di halaman login).
+const ADMIN = { user: 'mellogokil', pass: 'mellogokil12' };
+const KEY = 'mello_scoop_v2';
+const CART_KEY = 'mello_cart_v2';
+const SESSION_KEY = 'mello_admin_session';
+const REAL = ['lunas', 'diproses', 'selesai'];
+const STATUSES = ['menunggu_bayar', 'menunggu_konfirmasi', 'lunas', 'diproses', 'selesai', 'dibatalkan'];
+const STATUS_LABEL = { menunggu_bayar: 'Menunggu Pembayaran', menunggu_konfirmasi: 'Menunggu Konfirmasi', lunas: 'Lunas', diproses: 'Diproses', selesai: 'Selesai', dibatalkan: 'Dibatalkan' };
+const STATUS_BADGE = { menunggu_bayar: 'b-warn', menunggu_konfirmasi: 'b-warn', lunas: 'b-ok', diproses: 'b-brown', selesai: 'b-ok', dibatalkan: 'b-bad' };
+const METODE_LABEL = { transfer: 'Transfer Bank', qris: 'QRIS', cop: 'Cash on Pickup', cod: 'COD (Bayar di Tempat)' };
+const TONE = { original: '#D99C59', 'red-velvet': '#B84C53', matcha: '#78934F', 'dark-choco': '#49271E' };
+
+/* =====================================================
+   HELPER
+   ===================================================== */
+const $ = (s, r = document) => r.querySelector(s);
+const $$ = (s, r = document) => Array.from(r.querySelectorAll(s));
+const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+const rp = n => 'Rp' + Math.round(Number(n) || 0).toLocaleString('id-ID');
+const uid = () => Date.now().toString(36) + Math.random().toString(36).slice(2, 7);
+const slug = s => String(s).toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '') || 'produk';
+const tgl = ts => ts ? new Date(ts).toLocaleString('id-ID', { day: '2-digit', month: 'short', year: 'numeric', hour: '2-digit', minute: '2-digit' }) : '-';
+const todayStr = () => { const d = new Date(); return d.getFullYear() + '-' + String(d.getMonth() + 1).padStart(2, '0') + '-' + String(d.getDate()).padStart(2, '0'); };
+const normWa = w => { let n = String(w || '').replace(/\D/g, ''); if (n.startsWith('0')) n = '62' + n.slice(1); return n; };
+const validWa = w => /^(08\d{8,11}|62\d{8,12}|\+62\d{8,12})$/.test(String(w || '').replace(/[\s-]/g, ''));
+const waLink = (no, text) => 'https://wa.me/' + normWa(no) + '?text=' + encodeURIComponent(text);
+const fv = (f, name) => { const el = f.querySelector(`[name="${name}"]`); return el ? el.value : ''; };
+const fc = (f, name) => { const el = f.querySelector(`[name="${name}"]`); return !!(el && el.checked); };
+const isAdmin = () => sessionStorage.getItem(SESSION_KEY) === '1';
+
+function readFile(file) {
+  return new Promise((resolve, reject) => {
+    const r = new FileReader();
+    r.onload = () => resolve(r.result);
+    r.onerror = reject;
+    r.readAsDataURL(file);
+  });
+}
+
+function downloadCsv(name, rows) {
+  const csv = rows.map(r => r.map(c => `"${String(c ?? '').replace(/"/g, '""')}"`).join(',')).join('\r\n');
+  const blob = new Blob(['\uFEFF' + csv], { type: 'text/csv;charset=utf-8;' });
+  const url = URL.createObjectURL(blob);
+  const a = document.createElement('a');
+  a.href = url;
+  a.download = name;
+  document.body.appendChild(a);
+  a.click();
+  a.remove();
+  setTimeout(() => URL.revokeObjectURL(url), 1000);
+}
+
+let toastTimer;
+function toast(msg) {
+  const t = $('#toast');
+  t.textContent = msg;
+  t.classList.add('show');
+  clearTimeout(toastTimer);
+  toastTimer = setTimeout(() => t.classList.remove('show'), 2800);
+}
+function openModal(html) {
+  $('#modal').innerHTML = html;
+  $('#modalBg').classList.add('open');
+}
+function closeModal() {
+  $('#modalBg').classList.remove('open');
+  $('#modal').innerHTML = '';
+}
+function copyText(v) {
+  if (navigator.clipboard) {
+    navigator.clipboard.writeText(v).then(() => toast('Nomor invoice disalin.'), () => toast('Salin manual: ' + v));
+  } else {
+    toast('Salin manual: ' + v);
+  }
+}
+
+/* =====================================================
+   DATA (localStorage) — prototype, per browser/perangkat
+   ===================================================== */
+function defaults() {
+  return {
+    products: [
+      { id: 'original', nama: 'Original', harga: 10000, deskripsi: 'Cookie cup cokelat chip dengan luar renyah dan dalam lumer. Satu scoop, bikin kangen terus.', foto: './produk-original.jpg', stok: 30, aktif: true, hpp: { bahan: [], overhead: 0 } },
+      { id: 'red-velvet', nama: 'Red Velvet', harga: 10000, deskripsi: 'Red velvet dengan white chocolate dan isian keju yang creamy. Manis, sedikit asam, bikin ketagihan.', foto: './produk-red-velvet.jpg', stok: 30, aktif: true, hpp: { bahan: [], overhead: 0 } },
+      { id: 'matcha', nama: 'Matcha', harga: 10000, deskripsi: 'Matcha pekat dengan white chocolate di tengah. Lembut, creamy, dan sulit dilupakan.', foto: './produk-matcha.jpg', stok: 30, aktif: true, hpp: { bahan: [], overhead: 0 } },
+      { id: 'dark-choco', nama: 'Dark Choco', harga: 10000, deskripsi: 'Cookie cokelat pekat dengan potongan dark chocolate besar di setiap scoop. Tegas dan intens.', foto: './produk-dark-choco.jpg', stok: 30, aktif: true, hpp: { bahan: [], overhead: 0 } }
+    ],
+    orders: [],
+    kas: [],
+    pembayaran: { bank: [], qris: '', cop: true, cod: { aktif: false, biaya: 0, area: '' } }
+  };
+}
+function normalize(d) {
+  const def = defaults();
+  d = d && typeof d === 'object' ? d : {};
+  const pb = { ...def.pembayaran, ...(d.pembayaran || {}) };
+  pb.cod = { ...def.pembayaran.cod, ...((d.pembayaran || {}).cod || {}) };
+  pb.bank = Array.isArray(pb.bank) ? pb.bank : [];
+  const products = (Array.isArray(d.products) ? d.products : def.products).map(p => ({
+    id: String(p.id || slug(p.nama || 'produk')),
+    nama: String(p.nama || 'Produk'),
+    harga: Number(p.harga) || 0,
+    deskripsi: String(p.deskripsi || ''),
+    foto: String(p.foto || ''),
+    stok: Number(p.stok) || 0,
+    aktif: p.aktif !== false,
+    hpp: { bahan: Array.isArray(p.hpp?.bahan) ? p.hpp.bahan : [], overhead: Number(p.hpp?.overhead) || 0 }
+  }));
+  return {
+    products,
+    orders: Array.isArray(d.orders) ? d.orders : [],
+    kas: Array.isArray(d.kas) ? d.kas : [],
+    pembayaran: pb
+  };
+}
+function load() {
+  let raw = null;
+  try { raw = JSON.parse(localStorage.getItem(KEY)); } catch (e) { raw = null; }
+  return normalize(raw);
+}
+function save() {
+  try {
+    localStorage.setItem(KEY, JSON.stringify(db));
+    return true;
+  } catch (e) {
+    toast('Penyimpanan browser penuh. Hapus foto yang besar (QRIS/produk) lalu coba lagi.');
+    return false;
+  }
+}
+let db = load();
+
+let cart = loadCart();
+function loadCart() { try { return JSON.parse(sessionStorage.getItem(CART_KEY)) || {}; } catch (e) { return {}; } }
+function saveCart() { try { sessionStorage.setItem(CART_KEY, JSON.stringify(cart)); } catch (e) { /* abaikan */ } }
+
+let adminFilter = 'semua';
+let reportPeriod = 'semua';
+let hppSel = null;
+let hppDraft = null;
+
+/* =====================================================
+   LOGIKA PRODUK, HARGA, STOK, HPP
+   ===================================================== */
+const findProduct = id => db.products.find(p => p.id === id);
+const hppPerCup = p => {
+  if (!p) return 0;
+  const bahan = (p.hpp?.bahan || []).reduce((s, b) => s + (Number(b.pakai) || 0) * (Number(b.harga) || 0), 0);
+  return bahan + (Number(p.hpp?.overhead) || 0);
+};
+const hargaInfo = () => {
+  const hs = db.products.map(p => Number(p.harga) || 0);
+  if (!hs.length) return 'Harga segera hadir';
+  const min = Math.min(...hs), max = Math.max(...hs);
+  return min === max ? `Semua varian ${rp(min)}` : `Mulai ${rp(min)}`;
+};
+const stokBadge = st => {
+  st = Number(st) || 0;
+  if (st <= 0) return '<span class="badge b-bad">Habis</span>';
+  if (st < 5) return `<span class="badge b-warn">Sisa ${st}</span>`;
+  return '<span class="badge b-ok">Tersedia</span>';
+};
+function metodeTersedia(m) {
+  if (m === 'transfer' || m === 'qris') return true;
+  if (m === 'cop') return !!db.pembayaran.cop;
+  if (m === 'cod') return !!db.pembayaran.cod.aktif;
+  return false;
+}
+function makeInv() {
+  const d = new Date();
+  const yy = String(d.getFullYear()).slice(-2);
+  const mm = String(d.getMonth() + 1).padStart(2, '0');
+  const dd = String(d.getDate()).padStart(2, '0');
+  const ch = 'ABCDEFGHJKLMNPQRSTUVWXYZ23456789';
+  let inv;
+  do {
+    let r = '';
+    for (let i = 0; i < 4; i++) r += ch[Math.floor(Math.random() * ch.length)];
+    inv = `INV-${yy}${mm}${dd}-${r}`;
+  } while (db.orders.some(o => o.inv === inv));
+  return inv;
+}
+function restock(o, sign) {
+  o.items.forEach(i => {
+    const p = findProduct(i.id);
+    if (p) p.stok = Math.max(0, (Number(p.stok) || 0) + sign * i.qty);
+  });
+}
+
+/* =====================================================
+   KERANJANG (pilihan banyak varian sekaligus)
+   ===================================================== */
+function cartItems() {
+  return db.products
+    .filter(p => p.aktif && (cart[p.id] || 0) > 0)
+    .map(p => ({ id: p.id, nama: p.nama, qty: cart[p.id], harga: Number(p.harga) || 0, subtotal: cart[p.id] * (Number(p.harga) || 0) }));
+}
+const cartSubtotal = () => cartItems().reduce((s, i) => s + i.subtotal, 0);
+function changeQty(id, d) {
+  const p = findProduct(id);
+  if (!p) return;
+  const st = Number(p.stok) || 0;
+  let next = (cart[id] || 0) + d;
+  if (next > st) { next = st; toast(`Stok ${p.nama} tersisa ${st}.`); }
+  next = Math.max(0, next);
+  if (next === 0) delete cart[id]; else cart[id] = next;
+  saveCart();
+  refreshCart();
+}
+function stepper(p) {
+  const q = cart[p.id] || 0;
+  const st = Number(p.stok) || 0;
+  return `<div class="stepper">
+    <button type="button" data-act="qty" data-id="${esc(p.id)}" data-d="-1" aria-label="Kurangi ${esc(p.nama)}" ${q <= 0 ? 'disabled' : ''}>−</button>
+    <span aria-live="polite">${q}</span>
+    <button type="button" data-act="qty" data-id="${esc(p.id)}" data-d="1" aria-label="Tambah ${esc(p.nama)}" ${(st <= 0 || q >= st) ? 'disabled' : ''}>+</button>
+  </div>`;
+}
+function productCard(p) {
+  return `<article class="pcard" style="--tone:${TONE[p.id] || '#D99C59'}">
+    <div class="ph"><img src="${esc(p.foto)}" alt="Foto ${esc(p.nama)}" loading="lazy" onerror="this.style.display='none'"></div>
+    <div class="bd">
+      <h3>${esc(p.nama)}</h3>
+      <p class="muted small">${esc(p.deskripsi)}</p>
+      <div class="row-between"><span class="price">${rp(p.harga)}</span>${stokBadge(p.stok)}</div>
+      <div class="row-between"><span class="small muted">Jumlah cup</span>${stepper(p)}</div>
+    </div>
+  </article>`;
+}
+function productCards() {
+  const list = db.products.filter(p => p.aktif);
+  return list.length ? list.map(productCard).join('') : '<p class="muted">Belum ada produk yang tersedia.</p>';
+}
+function renderPickList() {
+  const el = $('#pickList');
+  if (!el) return;
+  const list = db.products.filter(p => p.aktif);
+  el.innerHTML = list.length ? list.map(p => `<article class="pick" style="--tone:${TONE[p.id] || '#D99C59'}">
+      <img src="${esc(p.foto)}" alt="Foto ${esc(p.nama)}" onerror="this.style.visibility='hidden'">
+      <div>
+        <h3>${esc(p.nama)}</h3>
+        <p class="price">${rp(p.harga)}</p>
+        ${stokBadge(p.stok)}
+      </div>
+      ${stepper(p)}
+    </article>`).join('') : '<p class="muted">Belum ada produk yang tersedia.</p>';
+}
+function renderSummary() {
+  const el = $('#summary');
+  if (!el) return;
+  const items = cartItems();
+  const sub = cartSubtotal();
+  const sel = document.querySelector('input[name="metode"]:checked');
+  const metode = sel ? sel.value : 'transfer';
+  const ongkir = metode === 'cod' ? (Number(db.pembayaran.cod.biaya) || 0) : 0;
+  const total = sub + ongkir;
+  el.innerHTML = `
+    <h3 class="sum-title">Ringkasan Pesanan</h3>
+    ${items.length
+      ? `<ul class="sum-list">${items.map(i => `<li><span>${esc(i.nama)} <small class="muted">× ${i.qty}</small></span><b>${rp(i.subtotal)}</b></li>`).join('')}</ul>`
+      : '<p class="muted">Belum ada varian dipilih. Tambahkan jumlah cup di sebelah kiri.</p>'}
+    <div class="sum-row"><span>Subtotal</span><b>${rp(sub)}</b></div>
+    <div class="sum-row"><span>Ongkir (khusus COD)</span><b>${rp(ongkir)}</b></div>
+    <div class="sum-total"><span>Total pembayaran</span><b>${rp(total)}</b></div>`;
+  const btn = $('#btnPesan');
+  if (btn) btn.disabled = !items.length;
+}
+function refreshCart() {
+  $$('[data-products]').forEach(el => { el.innerHTML = productCards(); });
+  renderPickList();
+  renderSummary();
+}
+
+/* =====================================================
+   PEMESANAN
+   ===================================================== */
+function submitPesan(f) {
+  const items = cartItems();
+  const nama = fv(f, 'nama').trim();
+  const wa = fv(f, 'wa').trim();
+  const alamat = fv(f, 'alamat').trim();
+  const catatan = fv(f, 'catatan').trim();
+  const sel = f.querySelector('input[name="metode"]:checked');
+  const metode = sel ? sel.value : '';
+  if (!items.length) return toast('Pilih minimal 1 varian dan jumlah cup.');
+  if (!nama) return toast('Nama pemesan wajib diisi.');
+  if (!validWa(wa)) return toast('Nomor WhatsApp tidak valid. Contoh: 08xxxxxxxxxx.');
+  if (!alamat) return toast('Alamat / titik temu wajib diisi.');
+  if (!metode || !metodeTersedia(metode)) return toast('Pilih metode pembayaran yang tersedia.');
+  for (const i of items) {
+    const p = findProduct(i.id);
+    const st = Number(p.stok) || 0;
+    if (i.qty > st) return toast(`Stok ${i.nama} tersisa ${st}. Kurangi jumlahnya.`);
+  }
+  const ongkir = metode === 'cod' ? (Number(db.pembayaran.cod.biaya) || 0) : 0;
+  const snap = items.map(i => ({ id: i.id, nama: i.nama, qty: i.qty, harga: i.harga, subtotal: i.subtotal, hppCup: hppPerCup(findProduct(i.id)) }));
+  const subtotal = snap.reduce((s, i) => s + i.subtotal, 0);
+  const order = {
+    id: uid(),
+    inv: makeInv(),
+    ts: Date.now(),
+    nama, wa, alamat, catatan,
+    metode,
+    items: snap,
+    subtotal,
+    ongkir,
+    total: subtotal + ongkir,
+    status: (metode === 'transfer' || metode === 'qris') ? 'menunggu_bayar' : 'menunggu_konfirmasi'
+  };
+  snap.forEach(i => { const p = findProduct(i.id); p.stok = Math.max(0, (Number(p.stok) || 0) - i.qty); });
+  db.orders.unshift(order);
+  if (!save()) {
+    db.orders.shift();
+    snap.forEach(i => { const p = findProduct(i.id); p.stok = (Number(p.stok) || 0) + i.qty; });
+    return;
+  }
+  cart = {};
+  saveCart();
+  location.hash = '#/konfirmasi/' + encodeURIComponent(order.inv);
+  toast('Pesanan dibuat. Simpan nomor invoice kamu.');
+}
+
+/* =====================================================
+   LAYOUT PUBLIK
+   ===================================================== */
+function publicShell(page, body) {
+  const links = [['#/', 'Beranda', 'home'], ['#/tentang', 'Tentang', 'tentang'], ['#/produk', 'Produk', 'produk'], ['#/pesan', 'Pesan', 'pesan'], ['#/kontak', 'Kontak', 'kontak']];
+  const nav = links.map(([h, t, k]) => `<a href="${h}" class="${page === k ? 'on' : ''}">${t}</a>`).join('');
+  const mnav = links.map(([h, t, k]) => `<a href="${h}" class="${page === k ? 'on' : ''}">${t}</a>`).join('');
+  return `
+  <header class="topbar">
+    <div class="wrap">
+      <a href="#/" class="brand" aria-label="Beranda Mello! Scoop Cookies"><img src="./logo-mello.png" alt="Logo Mello! Scoop Cookies"></a>
+      <nav class="nav" aria-label="Navigasi utama">${nav}</nav>
+      <div class="hdr-actions">
+        <a href="#/pesan" class="btn btn-red btn-sm">Pesan Sekarang</a>
+        <button class="menu-btn" type="button" data-act="menu" aria-label="Buka menu">☰</button>
+      </div>
+    </div>
+    <nav class="mnav" id="mnav" aria-label="Menu mobile">${mnav}</nav>
+  </header>
+  <main>${body}</main>
+  <footer class="footer">
+    <div class="wrap">
+      <div class="footer-grid">
+        <div>
+          <div class="flogo"><img src="./logo-mello.png" alt="Logo Mello! Scoop Cookies"></div>
+          <p class="small" style="margin-top:14px;color:#d8c6b2;max-width:360px">${BRAND.tagline}. Cookie cup dengan scoop lumer, dibuat untuk dinikmati pelan-pelan.</p>
+        </div>
+        <div>
+          <h3>Hubungi Kami</h3>
+          <p><a href="${waLink(BRAND.wa, 'Halo kak, saya mau tanya tentang Mello! Scoop Cookies.')}" target="_blank" rel="noopener">WhatsApp ${BRAND.waTampil}</a></p>
+          <p style="margin-top:6px"><a href="mailto:${BRAND.email}">${BRAND.email}</a></p>
+        </div>
+        <div>
+          <h3>Ikuti Kami</h3>
+          <p><a href="${BRAND.igUrl}" target="_blank" rel="noopener">Instagram @${BRAND.ig}</a></p>
+          <p style="margin-top:6px"><a href="#/pesan">Buat pesanan</a> · <a href="#/konfirmasi">Cek invoice</a></p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© ${new Date().getFullYear()} Mello! Scoop Cookies</span>
+        <a href="#/admin">Admin</a>
+      </div>
+    </div>
+  </footer>`;
+}
+
+function pageHome() {
+  return `
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <p class="eyebrow">${BRAND.tagline}</p>
+        <h1>Cookie cup lumer dengan <em>scoop</em> yang bikin nagih.</h1>
+        <p class="lead">Empat varian rasa: Original, Red Velvet, Matcha, dan Dark Choco. ${hargaInfo()}. Pilih satu atau beberapa varian sekaligus, lalu pesan langsung lewat website.</p>
+        <div class="hero-cta">
+          <a class="btn btn-red" href="#/pesan">Pesan Sekarang</a>
+          <a class="btn btn-ghost" href="#/produk">Lihat Produk</a>
+        </div>
+        <div class="chips">
+          <span>4 varian rasa</span>
+          <span>${hargaInfo()}</span>
+          <span>Beberapa metode pembayaran</span>
+        </div>
+      </div>
+      <div class="hero-art">
+        <img class="hero-photo" src="./produk-original.jpg" alt="Cookie cup Mello! Scoop Cookies Original">
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-alt">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <p class="eyebrow">Menu Pilihan</p>
+          <h2>Empat rasa, satu favorit</h2>
+          <p>Tambahkan jumlah cup di setiap varian. Stok dan total pesanan dihitung otomatis.</p>
+        </div>
+        <a class="btn btn-brown" href="#/pesan">Lanjut ke Pesan</a>
+      </div>
+      <div class="pgrid" data-products>${productCards()}</div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap feat">
+      <div class="card">
+        <div class="ico">🍪</div>
+        <h3>Pilih banyak varian</h3>
+        <p class="muted mt">Mau mencoba semua rasa? Tambahkan beberapa varian dalam satu pesanan dan lihat total otomatis.</p>
+      </div>
+      <div class="card">
+        <div class="ico">💳</div>
+        <h3>Bayar dengan cara pilihanmu</h3>
+        <p class="muted mt">Transfer bank, QRIS resmi, bayar saat ambil, atau COD jika layanan pengantaran tersedia.</p>
+      </div>
+      <div class="card">
+        <div class="ico">💬</div>
+        <h3>Konfirmasi lewat WhatsApp</h3>
+        <p class="muted mt">Simpan nomor invoice, lalu admin akan menghubungi kamu untuk konfirmasi pesanan.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="cta">
+    <div class="wrap">
+      <div class="cta-box">
+        <div>
+          <h2>Siap pesan cookie cup favoritmu?</h2>
+          <p>Pilih varian dan jumlah cup, isi data pengiriman, lalu pilih metode pembayaran.</p>
+        </div>
+        <a class="btn btn-ghost" href="#/pesan" style="background:var(--cream)">Mulai Pesan</a>
+      </div>
+    </div>
+  </section>`;
+}
+
+function pageTentang() {
+  return `
+  <section class="page-head">
+    <div class="wrap">
+      <p class="eyebrow">Tentang Kami</p>
+      <h1>Mello! Scoop Cookies</h1>
+      <p class="lead">${BRAND.tagline}. Kami membuat cookie cup dengan scoop lumer di dalamnya, supaya setiap gigitan terasa seperti hadiah kecil.</p>
+    </div>
+  </section>
+  <section class="section">
+    <div class="wrap story">
+      <div>
+        <p>Mello! Scoop Cookies hadir dengan satu tujuan sederhana: membuat camilan yang bikin hari terasa lebih manis. Setiap cup berisi cookie hangat dengan scoop yang melimpah.</p>
+        <p>Kami menghadirkan empat varian rasa yang saling melengkapi: Original yang klasik, Red Velvet yang manis dan creamy, Matcha yang lembut, dan Dark Choco yang pekat untuk pecinta cokelat sejati.</p>
+        <span class="badge-since">SINCE 2026</span>
+      </div>
+      <div class="story-img">
+        <img src="./logo-mello.png" alt="Logo Mello! Scoop Cookies">
+      </div>
+    </div>
+  </section>
+  <section class="section section-alt">
+    <div class="wrap">
+      <div class="sec-head"><div><p class="eyebrow">Nilai Kami</p><h2>Yang kami janjikan</h2></div></div>
+      <div class="feat">
+        <div class="card"><div class="ico">🍫</div><h3>Empat rasa, konsisten</h3><p class="muted mt">Setiap varian dibuat dengan resep yang sama setiap batch, supaya rasanya selalu bisa kamu andalkan.</p></div>
+        <div class="card"><div class="ico">🛒</div><h3>Pesan mudah</h3><p class="muted mt">Pilih varian, isi data, pilih pembayaran. Semua tercatat dengan nomor invoice.</p></div>
+        <div class="card"><div class="ico">🤝</div><h3>Dekat dengan pelanggan</h3><p class="muted mt">Konfirmasi pesanan dilakukan langsung lewat WhatsApp dan Instagram kami.</p></div>
+      </div>
+    </div>
+  </section>`;
+}
+
+function pageProduk() {
+  return `
+  <section class="page-head">
+    <div class="wrap">
+      <p class="eyebrow">Daftar Produk</p>
+      <h1>Pilih varian favoritmu</h1>
+      <p class="lead">${hargaInfo()}. Atur jumlah cup di tiap varian, lalu lanjutkan ke halaman pesan.</p>
+    </div>
+  </section>
+  <section class="section" style="padding-top:20px">
+    <div class="wrap">
+      <div class="pgrid" data-products>${productCards()}</div>
+      <div class="center mt"><a class="btn btn-red" href="#/pesan">Lanjut ke Pesan</a></div>
+    </div>
+  </section>`;
+}
+
+function pagePesan() {
+  const metodes = [
+    { v: 'transfer', l: 'Transfer Bank', d: 'Transfer ke rekening yang tertera, lalu kirim bukti ke WhatsApp admin.' },
+    { v: 'qris', l: 'QRIS', d: 'Scan QRIS resmi usaha kami setelah pesanan dibuat.' },
+    { v: 'cop', l: 'Cash on Pickup', d: 'Bayar tunai saat mengambil pesanan di lokasi yang disepakati.' },
+    { v: 'cod', l: 'COD (Bayar di Tempat)', d: 'Bayar saat pesanan diantar. Ongkir sesuai pengaturan admin.' }
+  ].filter(m => metodeTersedia(m.v));
+  return publicShell('pesan', `
+  <section class="page-head">
+    <div class="wrap">
+      <p class="eyebrow">Form Pemesanan</p>
+      <h1>Pesan Mello! Scoop Cookies</h1>
+      <p class="lead">Pilih satu atau beberapa varian sekaligus, lalu isi data pengiriman dan metode pembayaran.</p>
+    </div>
+  </section>
+  <section class="wrap pesan-grid" style="margin-top:20px">
+    <div>
+      <p class="lbl" style="margin-bottom:12px">1. Pilih varian &amp; jumlah cup</p>
+      <div id="pickList" class="picks"></div>
+    </div>
+    <form id="formPesan" class="card form-stack" novalidate>
+      <div id="summary"></div>
+      <p class="lbl" style="margin-bottom:-6px">2. Data pemesan</p>
+      <div>
+        <label class="lbl" for="pNama">Nama pemesan *</label>
+        <input id="pNama" class="field" name="nama" maxlength="60" autocomplete="name">
+      </div>
+      <div>
+        <label class="lbl" for="pWa">Nomor WhatsApp *</label>
+        <input id="pWa" class="field" name="wa" inputmode="tel" maxlength="16" placeholder="08xxxxxxxxxx" autocomplete="tel">
+      </div>
+      <div>
+        <label class="lbl" for="pAlamat">Alamat / titik temu / lokasi ambil *</label>
+        <textarea id="pAlamat" class="field" name="alamat" rows="2" maxlength="250" placeholder="Tulis alamat atau patokan lengkap"></textarea>
+      </div>
+      <div>
+        <label class="lbl" for="pCatatan">Catatan (opsional)</label>
+        <textarea id="pCatatan" class="field" name="catatan" rows="2" maxlength="200" placeholder="Contoh: jangan terlalu manis"></textarea>
+      </div>
+      <p class="lbl" style="margin-bottom:-6px">3. Metode pembayaran *</p>
+      <div class="radios">
+        ${metodes.map((m, i) => `<label class="radio-card"><input type="radio" name="metode" value="${m.v}" ${i === 0 ? 'checked' : ''}><span><b>${m.l}</b><small>${m.d}</small></span></label>`).join('')}
+      </div>
+      <button id="btnPesan" class="btn btn-brown btn-block" type="submit">Buat Pesanan</button>
+      <p class="small muted center">Pesanan tersimpan di browser ini. Status pembayaran dikonfirmasi oleh admin, bukan otomatis.</p>
+    </form>
+  </section>`);
+}
+
+function pageKonfirmasi(inv) {
+  const o = db.orders.find(x => x.inv === inv);
+  if (!o) {
+    return publicShell('', `
+    <section class="section">
+      <div class="wrap narrow">
+        <div class="card center">
+          <h1>Pesanan tidak ditemukan</h1>
+          <p class="muted mt">Pastikan nomor invoice benar. Pesanan hanya tersimpan di browser dan perangkat yang dipakai saat memesan.</p>
+          <div class="row-gap" style="justify-content:center;margin-top:20px"><a class="btn btn-brown" href="#/pesan">Buat pesanan</a></div>
+        </div>
+      </div>
+    </section>`);
+  }
+  const m = o.metode;
+  let instr = '';
+  if (m === 'transfer') {
+    const banks = db.pembayaran.bank;
+    instr = `<p>Transfer <b>${rp(o.total)}</b> ke salah satu rekening berikut, lalu kirim bukti transfer ke WhatsApp admin dengan menyertakan nomor invoice.</p>
+      ${banks.length
+        ? `<div class="banks">${banks.map(b => `<div class="bank"><b>${esc(b.bank)}</b><span>${esc(b.norek)}</span><small class="muted">a.n. ${esc(b.an)}</small></div>`).join('')}</div>`
+        : '<p class="warn-note mt">Admin belum mengisi rekening. Silakan hubungi admin melalui WhatsApp.</p>'}`;
+  } else if (m === 'qris') {
+    instr = `<p>Scan QRIS berikut untuk membayar <b>${rp(o.total)}</b>, lalu kirim bukti pembayaran ke WhatsApp admin.</p>
+      ${db.pembayaran.qris
+        ? `<img class="qris" src="${db.pembayaran.qris}" alt="QRIS resmi Mello! Scoop Cookies">`
+        : '<p class="warn-note mt">QRIS belum diunggah admin. Silakan hubungi admin untuk pembayaran.</p>'}`;
+  } else if (m === 'cop') {
+    instr = `<p>Bayar <b>${rp(o.total)}</b> secara tunai saat mengambil pesanan di lokasi yang disepakati. Admin akan menghubungi kamu lewat WhatsApp untuk konfirmasi.</p>`;
+  } else {
+    instr = `<p>Bayar <b>${rp(o.total)}</b> saat pesanan diantar (sudah termasuk ongkir ${rp(o.ongkir)}). Admin akan mengonfirmasi area pengantaran lewat WhatsApp.</p>`;
+  }
+  const pesanWa = `Halo admin Mello! Scoop Cookies, saya sudah pesan. No. Invoice: ${o.inv}, atas nama ${o.nama}, total ${rp(o.total)}, metode ${METODE_LABEL[m] || m}.`;
+  return publicShell('', `
+  <section class="section">
+    <div class="wrap narrow">
+      <div class="card">
+        <p class="eyebrow center">Pesanan Kamu</p>
+        <h1 class="center" style="margin-top:6px">Pesanan kamu sudah dibuat</h1>
+        <p class="muted center mt">Simpan nomor invoice ini untuk konfirmasi.</p>
+        <div class="inv-box mt">
+          <p class="small muted">Nomor invoice</p>
+          <code>${esc(o.inv)}</code>
+          <div class="row-gap" style="justify-content:center">
+            <button class="btn btn-ghost btn-sm" type="button" data-act="copy" data-val="${esc(o.inv)}">Salin invoice</button>
+          </div>
+        </div>
+        <div class="row-between mt">
+          <span class="muted small">Status</span>
+          <span class="badge ${STATUS_BADGE[o.status] || 'b-gray'}">${STATUS_LABEL[o.status] || o.status}</span>
+        </div>
+        <p class="small muted" style="margin-top:6px">Status diperbarui oleh admin setelah pembayaran atau pesanan dikonfirmasi.</p>
+
+        <h3 class="mt">Rincian pesanan</h3>
+        <div class="kv mt">
+          ${o.items.map(i => `<div><span>${esc(i.nama)} × ${i.qty}</span><span>${rp(i.subtotal)}</span></div>`).join('')}
+          <div><span>Subtotal</span><span>${rp(o.subtotal)}</span></div>
+          <div><span>Ongkir</span><span>${rp(o.ongkir)}</span></div>
+          <div><span>Total</span><span>${rp(o.total)}</span></div>
+          <div><span>Nama</span><span>${esc(o.nama)}</span></div>
+          <div><span>WhatsApp</span><span>${esc(o.wa)}</span></div>
+          <div><span>Alamat / lokasi</span><span>${esc(o.alamat)}</span></div>
+          <div><span>Metode</span><span>${esc(METODE_LABEL[m] || m)}</span></div>
+          ${o.catatan ? `<div><span>Catatan</span><span>${esc(o.catatan)}</span></div>` : ''}
+        </div>
+
+        <h3 class="mt">Cara pembayaran</h3>
+        <div class="mt">${instr}</div>
+
+        <div class="row-gap" style="justify-content:center;margin-top:24px">
+          <a class="btn btn-red" href="${waLink(BRAND.wa, pesanWa)}" target="_blank" rel="noopener">Konfirmasi via WhatsApp</a>
+          <a class="btn btn-ghost" href="#/">Kembali ke beranda</a>
+        </div>
+      </div>
+    </div>
+  </section>`);
+}
+
+function pageKontak() {
+  return `
+  <section class="page-head">
+    <div class="wrap">
+      <p class="eyebrow">Kontak</p>
+      <h1>Hubungi Mello! Scoop Cookies</h1>
+      <p class="lead">Ada pertanyaan tentang pesanan? Sertakan nomor invoice saat menghubungi kami.</p>
+    </div>
+  </section>
+  <section class="section" style="padding-top:20px">
+    <div class="wrap kgrid">
+      <a class="card kcard" href="${waLink(BRAND.wa, 'Halo kak, saya mau tanya tentang Mello! Scoop Cookies.')}" target="_blank" rel="noopener">
+        <span class="ico">💬</span><b>WhatsApp</b><span>${BRAND.waTampil}</span>
+      </a>
+      <a class="card kcard" href="${BRAND.igUrl}" target="_blank" rel="noopener">
+        <span class="ico">📸</span><b>Instagram</b><span>@${BRAND.ig}</span>
+      </a>
+      <a class="card kcard" href="mailto:${BRAND.email}">
+        <span class="ico">✉️</span><b>Email</b><span>${BRAND.email}</span>
+      </a>
+    </div>
+    <div class="wrap mt" style="max-width:1180px">
+      <div class="card">
+        <h3>Cara pesan</h3>
+        <div class="kv mt">
+          <div><span>1. Pilih varian</span><span>Atur jumlah cup di halaman Pesan</span></div>
+          <div><span>2. Isi data</span><span>Nama, WhatsApp, dan alamat / titik temu</span></div>
+          <div><span>3. Pilih pembayaran</span><span>Simpan nomor invoice dan konfirmasi via WhatsApp</span></div>
+        </div>
+      </div>
+    </div>
+  </section>`;
+}
+
+function loginPage() {
+  return `
+  <div class="login-wrap">
+    <div class="card login-card">
+      <img class="login-logo" src="./logo-mello.png" alt="Logo Mello! Scoop Cookies">
+      <h1 class="center" style="margin-top:6px;font-size:28px">Admin Dashboard</h1>
+      <p class="muted small center mt">Masuk untuk mengelola pesanan, produk, stok, dan keuangan.</p>
+      <form id="formLogin" class="form-stack">
+        <div>
+          <label class="lbl" for="lUser">Username</label>
+          <input id="lUser" class="field" autocomplete="username" required>
+        </div>
+        <div>
+          <label class="lbl" for="lPass">Password</label>
+          <input id="lPass" type="password" class="field" autocomplete="current-password" required>
+        </div>
+        <p id="loginErr" class="err" hidden>Username atau password salah.</p>
+        <button class="btn btn-brown btn-block" type="submit">Masuk</button>
+      </form>
+      <div class="note">
+        <b>Catatan penting:</b> Data website ini hanya disimpan di localStorage browser dan perangkat yang sedang dipakai. Login admin ini hanya penghalang sederhana di sisi browser, <b>bukan keamanan</b> untuk penggunaan publik. Untuk operasional nyata, gunakan sistem database dan autentikasi yang aman.
+      </div>
+      <p class="center mt small"><a href="#/">← Kembali ke website</a></p>
+    </div>
+  </div>`;
+}
+
+/* =====================================================
+   ADMIN: LAYOUT & HALAMAN
+   ===================================================== */
+const adminHead = (title, sub) => `<header class="ahead"><p class="eyebrow">Admin · Mello!</p><h1>${title}</h1>${sub ? `<p class="muted">${sub}</p>` : ''}</header>`;
+const kasSaldo = () => db.kas.reduce((s, k) => s + (k.tipe === 'masuk' ? Number(k.jumlah) : -Number(k.jumlah)), 0);
+const sumKas = tipe => db.kas.filter(k => k.tipe === tipe).reduce((s, k) => s + Number(k.jumlah), 0);
+
+function periodOrders(list) {
+  if (reportPeriod !== 'bulan') return list;
+  const now = new Date();
+  return list.filter(o => { const d = new Date(o.ts); return d.getFullYear() === now.getFullYear() && d.getMonth() === now.getMonth(); });
+}
+function periodKas(list) {
+  if (reportPeriod !== 'bulan') return list;
+  const now = new Date();
+  return list.filter(k => { const d = new Date(k.tgl + 'T00:00:00'); return d.getFullYear() === now.getFullYear() && d.getMonth() === now.getMonth(); });
+}
+function laporanData() {
+  const orders = periodOrders(db.orders.filter(o => REAL.includes(o.status)));
+  const penjualan = orders.reduce((s, o) => s + o.subtotal, 0);
+  const ongkir = orders.reduce((s, o) => s + (Number(o.ongkir) || 0), 0);
+  const hpp = orders.reduce((s, o) => s + o.items.reduce((a, i) => a + (Number(i.hppCup) || 0) * i.qty, 0), 0);
+  const labaKotor = penjualan - hpp;
+  const kas = periodKas(db.kas);
+  const kasMasuk = kas.filter(k => k.tipe === 'masuk').reduce((s, k) => s + Number(k.jumlah), 0);
+  const kasKeluar = kas.filter(k => k.tipe === 'keluar').reduce((s, k) => s + Number(k.jumlah), 0);
+  const labaBersih = labaKotor + ongkir + kasMasuk - kasKeluar;
+  return { orders, penjualan, ongkir, hpp, labaKotor, kasMasuk, kasKeluar, labaBersih, kas };
+}
+
+function ordersMini(list) {
+  return `<div class="table-wrap"><table><thead><tr><th>Invoice</th><th>Pembeli</th><th>Total</th><th>Status</th></tr></thead><tbody>
+    ${list.map(o => `<tr><td><code>${esc(o.inv)}</code></td><td>${esc(o.nama)}</td><td>${rp(o.total)}</td><td><span class="badge ${STATUS_BADGE[o.status]}">${STATUS_LABEL[o.status]}</span></td></tr>`).join('')}
+  </tbody></table></div>`;
+}
+
+function adminDashboard() {
+  const real = db.orders.filter(o => REAL.includes(o.status));
+  const omzet = real.reduce((s, o) => s + o.total, 0);
+  const aktif = db.orders.filter(o => o.status !== 'dibatalkan');
+  const tunggu = db.orders.filter(o => o.status === 'menunggu_bayar' || o.status === 'menunggu_konfirmasi').length;
+  const perItem = {};
+  aktif.forEach(o => o.items.forEach(i => {
+    perItem[i.id] = perItem[i.id] || { nama: i.nama, qty: 0 };
+    perItem[i.id].qty += i.qty;
+  }));
+  const rows = Object.values(perItem).sort((a, b) => b.qty - a.qty);
+  const maxQ = Math.max(1, ...rows.map(r => r.qty));
+  const low = db.products.filter(p => (Number(p.stok) || 0) < 5);
+  return `${adminHead('Dashboard Penjualan', 'Ringkasan pesanan, stok, dan kas usaha kamu.')}
+    <div class="kpis">
+      <div class="kpi card"><small>Omzet produk (lunas / diproses / selesai)</small><b>${rp(omzet)}</b></div>
+      <div class="kpi card"><small>Pesanan aktif</small><b>${aktif.length}</b></div>
+      <div class="kpi card"><small>Menunggu pembayaran / konfirmasi</small><b>${tunggu}</b></div>
+      <div class="kpi card"><small>Saldo kas (catatan manual)</small><b>${rp(kasSaldo())}</b></div>
+    </div>
+    <div class="two-col">
+      <div class="card">
+        <h3>Penjualan per varian</h3>
+        <div class="mt">${rows.length
+          ? rows.map(r => `<div class="bar-row"><div class="row-between"><span>${esc(r.nama)}</span><b>${r.qty} cup</b></div><div class="bar"><i style="width:${Math.round(r.qty / maxQ * 100)}%"></i></div></div>`).join('')
+          : '<p class="muted">Belum ada penjualan.</p>'}</div>
+      </div>
+      <div class="card">
+        <h3>Stok menipis</h3>
+        ${low.length
+          ? `<ul class="plain">${low.map(p => `<li><span>${esc(p.nama)}</span> ${stokBadge(p.stok)}</li>`).join('')}</ul>`
+          : '<p class="muted mt">Semua stok aman.</p>'}
+      </div>
+    </div>
+    <div class="card mt">
+      <h3>Pesanan terbaru</h3>
+      <div class="mt">${db.orders.length ? ordersMini(db.orders.slice(0, 5)) : '<p class="muted">Belum ada pesanan.</p>'}</div>
+    </div>`;
+}
+
+function orderRow(o) {
+  const waMsg = `Halo kak ${o.nama}, ini konfirmasi pesanan ${o.inv} dari Mello! Scoop Cookies. Total ${rp(o.total)}, metode ${METODE_LABEL[o.metode] || o.metode}.`;
+  return `<tr>
+    <td><b>${esc(o.nama)}</b><br><code>${esc(o.inv)}</code><br><small class="muted">${tgl(o.ts)}</small><br>
+      <a href="${esc(waLink(o.wa, waMsg))}" target="_blank" rel="noopener">WhatsApp ${esc(o.wa)}</a></td>
+    <td>${o.items.map(i => `${esc(i.nama)} × ${i.qty}`).join('<br>')}<br><small class="muted">${esc(o.alamat)}</small></td>
+    <td><b>${rp(o.total)}</b><br><small class="muted">ongkir ${rp(o.ongkir)}</small></td>
+    <td>${esc(METODE_LABEL[o.metode] || o.metode)}</td>
+    <td><select class="field" data-status-id="${esc(o.id)}" aria-label="Ubah status ${esc(o.inv)}" style="min-width:170px">
+      ${STATUSES.map(s => `<option value="${s}" ${s === o.status ? 'selected' : ''}>${STATUS_LABEL[s]}</option>`).join('')}
+    </select></td>
+    <td class="actions"><button class="btn btn-danger btn-sm" type="button" data-act="delOrder" data-id="${esc(o.id)}">Hapus</button></td>
+  </tr>`;
+}
+
+function adminPesanan() {
+  const list = db.orders.filter(o => adminFilter === 'semua' || o.status === adminFilter);
+  return `${adminHead('Daftar Pesanan', 'Ubah status pesanan. Membatalkan pesanan otomatis mengembalikan stok.')}
+    <div class="toolbar">
+      <div>
+        <label class="lbl" for="fStatus">Filter status</label>
+        <select id="fStatus" class="field narrow">
+          <option value="semua" ${adminFilter === 'semua' ? 'selected' : ''}>Semua status</option>
+          ${STATUSES.map(s => `<option value="${s}" ${adminFilter === s ? 'selected' : ''}>${STATUS_LABEL[s]}</option>`).join('')}
+        </select>
+      </div>
+      <p class="small muted">${list.length} pesanan ditampilkan</p>
+    </div>
+    <div class="table-wrap"><table>
+      <thead><tr><th>Invoice &amp; Pembeli</th><th>Varian</th><th>Total</th><th>Metode</th><th>Status</th><th>Aksi</th></tr></thead>
+      <tbody>${list.map(orderRow).join('') || '<tr><td colspan="6" class="muted">Belum ada pesanan pada filter ini.</td></tr>'}</tbody>
+    </table></div>`;
+}
+
+function adminProduk() {
+  return `${adminHead('Produk', 'Tambah, ubah, atau hapus produk. Harga per varian diatur di sini.')}
+    <div class="toolbar"><button class="btn btn-brown" type="button" data-act="addProduk">+ Tambah Produk</button></div>
+    <div class="table-wrap"><table>
+      <thead><tr><th>Foto</th><th>Nama</th><th>Harga</th><th>Deskripsi</th><th>Tampil</th><th>Aksi</th></tr></thead>
+      <tbody>${db.products.map(p => `<tr>
+        <td><img class="thumb" src="${esc(p.foto)}" alt="" onerror="this.style.display='none'"></td>
+        <td><b>${esc(p.nama)}</b></td>
+        <td>${rp(p.harga)}</td>
+        <td class="small">${esc((p.deskripsi || '').slice(0, 90))}</td>
+        <td>${p.aktif ? '<span class="badge b-ok">Ya</span>' : '<span class="badge b-gray">Tidak</span>'}</td>
+        <td class="actions">
+          <button class="btn btn-ghost btn-sm" type="button" data-act="editProduk" data-id="${esc(p.id)}">Edit</button>
+          <button class="btn btn-danger btn-sm" type="button" data-act="delProduk" data-id="${esc(p.id)}">Hapus</button>
+        </td>
+      </tr>`).join('') || '<tr><td colspan="6" class="muted">Belum ada produk.</td></tr>'}</tbody>
+    </table></div>`;
+}
+
+function adminStok() {
+  return `${adminHead('Pengelolaan Stok', 'Stok berkurang otomatis saat pesanan dibuat dan kembali saat pesanan dibatalkan.')}
+    <form id="formStok" class="card">
+      <div class="table-wrap"><table>
+        <thead><tr><th>Varian</th><th>Status</th><th>Stok sekarang</th><th>Atur stok baru</th></tr></thead>
+        <tbody>${db.products.map(p => `<tr>
+          <td><b>${esc(p.nama)}</b></td>
+          <td>${stokBadge(p.stok)}</td>
+          <td>${Number(p.stok) || 0}</td>
+          <td><input class="field narrow" type="number" min="0" step="1" name="s_${esc(p.id)}" value="${Number(p.stok) || 0}" aria-label="Stok ${esc(p.nama)}"></td>
+        </tr>`).join('')}</tbody>
+      </table></div>
+      <div class="mt"><button class="btn btn-brown" type="submit">Simpan Stok</button></div>
+    </form>`;
+}
+
+function hppInit() {
+  const p = findProduct(hppSel) || db.products[0];
+  if (!p) { hppDraft = null; hppSel = null; return; }
+  hppSel = p.id;
+  hppDraft = {
+    __for: p.id,
+    bahan: (p.hpp?.bahan || []).map(b => ({ nama: b.nama || '', pakai: Number(b.pakai) || 0, harga: Number(b.harga) || 0 })),
+    overhead: Number(p.hpp?.overhead) || 0
+  };
+}
+function readHppDom() {
+  if (!hppDraft) return;
+  const rows = $$('.hb-row');
+  const oh = $('#hOverhead');
+  if (!rows.length && !oh) return;
+  hppDraft.bahan = rows.map(r => ({
+    nama: r.querySelector('.hb-nama').value.trim(),
+    pakai: Math.max(0, Number(r.querySelector('.hb-pakai').value) || 0),
+    harga: Math.max(0, Number(r.querySelector('.hb-harga').value) || 0)
+  }));
+  if (oh) hppDraft.overhead = Math.max(0, Number(oh.value) || 0);
+}
+function hppRowsHtml() {
+  if (!hppDraft.bahan.length) return '<tr><td colspan="5" class="muted">Belum ada bahan. Tambahkan bahan di bawah.</td></tr>';
+  return hppDraft.bahan.map((b, i) => `<tr class="hb-row">
+    <td><input class="field hb-nama" value="${esc(b.nama)}" placeholder="Contoh: Tepung"></td>
+    <td><input class="field hb-pakai" type="number" min="0" step="any" value="${b.pakai}"></td>
+    <td><input class="field hb-harga" type="number" min="0" step="any" value="${b.harga}"></td>
+    <td class="hb-sub">${rp(b.pakai * b.harga)}</td>
+    <td><button class="btn btn-danger btn-sm" type="button" data-act="hppDel" data-i="${i}">Hapus</button></td>
+  </tr>`).join('');
+}
+function updateHppPreview() {
+  const box = $('#hppCalc');
+  if (!box) return;
+  const p = findProduct(hppSel);
+  if (!p) return;
+  let bahan = 0;
+  $$('.hb-row').forEach(r => {
+    const pk = Number(r.querySelector('.hb-pakai').value) || 0;
+    const hr = Number(r.querySelector('.hb-harga').value) || 0;
+    const sub = pk * hr;
+    bahan += sub;
+    r.querySelector('.hb-sub').textContent = rp(sub);
+  });
+  const oh = Number($('#hOverhead').value) || 0;
+  const hpp = bahan + oh;
+  const jual = Number(p.harga) || 0;
+  const laba = jual - hpp;
+  const margin = jual > 0 ? laba / jual * 100 : 0;
+  box.innerHTML = `
+    <div class="calc-row"><span>Bahan per cup</span><b>${rp(bahan)}</b></div>
+    <div class="calc-row"><span>Biaya lain per cup</span><b>${rp(oh)}</b></div>
+    <div class="calc-row total"><span>HPP per cup</span><b>${rp(hpp)}</b></div>
+    <div class="calc-row"><span>Harga jual</span><b>${rp(jual)}</b></div>
+    <div class="calc-row"><span>Laba kotor per cup</span><b class="${laba < 0 ? 'neg' : ''}">${rp(laba)}</b></div>
+    <div class="calc-row"><span>Margin</span><b>${margin.toFixed(1)}%</b></div>`;
+}
+function adminHpp() {
+  if (!db.products.length) return `${adminHead('Kalkulator HPP', 'Tambahkan produk dulu di menu Produk.')}`;
+  if (!hppDraft || hppDraft.__for !== hppSel) hppInit();
+  const p = findProduct(hppSel);
+  return `${adminHead('Kalkulator HPP', 'Hitung modal per cup dari bahan dan biaya lain. Hasilnya dipakai di laporan laba.')}
+    <div class="card">
+      <div class="two">
+        <div>
+          <label class="lbl" for="hppSel">Pilih produk</label>
+          <select id="hppSel" class="field">${db.products.map(x => `<option value="${esc(x.id)}" ${x.id === hppSel ? 'selected' : ''}>${esc(x.nama)}</option>`).join('')}</select>
+        </div>
+      </div>
+      <form id="formHpp" class="form-stack mt">
+        <div class="table-wrap"><table>
+          <thead><tr><th>Bahan</th><th>Jumlah pakai per cup</th><th>Harga per satuan (Rp)</th><th>Subtotal</th><th></th></tr></thead>
+          <tbody id="hppRows">${hppRowsHtml()}</tbody>
+        </table></div>
+        <div><button class="btn btn-ghost btn-sm" type="button" data-act="hppAdd">+ Tambah bahan</button></div>
+        <div class="two">
+          <div>
+            <label class="lbl" for="hOverhead">Biaya lain per cup (kemasan, gas, dll) Rp</label>
+            <input id="hOverhead" class="field" type="number" min="0" step="any" value="${Number(hppDraft.overhead) || 0}">
+          </div>
+          <div id="hppCalc" class="calc"></div>
+        </div>
+        <div><button class="btn btn-brown" type="submit">Simpan HPP ${esc(p ? p.nama : '')}</button></div>
+      </form>
+    </div>`;
+}
+
+function adminKas() {
+  const list = [...db.kas].sort((a, b) => (String(b.tgl).localeCompare(String(a.tgl))) || (b.ts - a.ts));
+  return `${adminHead('Kas Masuk & Keluar', 'Catat pemasukan dan pengeluaran di luar penjualan pesanan.')}
+    <div class="kpis">
+      <div class="kpi card"><small>Kas masuk</small><b>${rp(sumKas('masuk'))}</b></div>
+      <div class="kpi card"><small>Kas keluar</small><b>${rp(sumKas('keluar'))}</b></div>
+      <div class="kpi card"><small>Saldo</small><b>${rp(kasSaldo())}</b></div>
+    </div>
+    <div class="two-col">
+      <div class="card">
+        <h3>Catat kas</h3>
+        <form id="formKas" class="form-stack mt">
+          <div class="two">
+            <div><label class="lbl">Tanggal</label><input class="field" type="date" name="tgl" value="${todayStr()}" required></div>
+            <div><label class="lbl">Tipe</label>
+              <select class="field" name="tipe"><option value="masuk">Kas masuk</option><option value="keluar">Kas keluar</option></select>
+            </div>
+          </div>
+          <div><label class="lbl">Jumlah (Rp)</label><input class="field" type="number" min="1" step="any" name="jumlah" required></div>
+          <div><label class="lbl">Keterangan</label><input class="field" name="ket" maxlength="120" required placeholder="Contoh: beli bahan tepung"></div>
+          <div><button class="btn btn-brown btn-sm" type="submit">Simpan Catatan</button></div>
+        </form>
+        <p class="note mt">Pembayaran pesanan tidak otomatis masuk ke kas. Catat sendiri di sini jika diperlukan, agar tidak terhitung dua kali di laporan.</p>
+      </div>
+      <div class="card">
+        <h3>Riwayat kas</h3>
+        <div class="table-wrap mt"><table>
+          <thead><tr><th>Tanggal</th><th>Tipe</th><th>Keterangan</th><th>Jumlah</th><th></th></tr></thead>
+          <tbody>${list.map(k => `<tr>
+            <td>${esc(k.tgl)}</td>
+            <td><span class="badge ${k.tipe === 'masuk' ? 'b-ok' : 'b-bad'}">${k.tipe === 'masuk' ? 'Masuk' : 'Keluar'}</span></td>
+            <td>${esc(k.ket)}</td>
+            <td><b>${rp(k.jumlah)}</b></td>
+            <td><button class="btn btn-danger btn-sm" type="button" data-act="delKas" data-id="${esc(k.id)}">Hapus</button></td>
+          </tr>`).join('') || '<tr><td colspan="5" class="muted">Belum ada catatan kas.</td></tr>'}</tbody>
+        </table></div>
+      </div>
+    </div>`;
+}
+
+function adminLaporan() {
+  const d = laporanData();
+  return `${adminHead('Laporan Keuangan', 'Penjualan, HPP, laba, dan kas. Hanya pesanan Lunas, Diproses, atau Selesai yang dihitung.')}
+    <div class="toolbar">
+      <div>
+        <label class="lbl" for="reportPeriod">Periode</label>
+        <select id="reportPeriod" class="field narrow">
+          <option value="semua" ${reportPeriod === 'semua' ? 'selected' : ''}>Semua waktu</option>
+          <option value="bulan" ${reportPeriod === 'bulan' ? 'selected' : ''}>Bulan ini</option>
+        </select>
+      </div>
+      <button class="btn btn-brown" type="button" data-act="exportCsv">Unduh CSV</button>
+    </div>
+    <div class="kpis">
+      <div class="kpi card"><small>Penjualan produk</small><b>${rp(d.penjualan)}</b></div>
+      <div class="kpi card"><small>HPP (modal produk)</small><b>${rp(d.hpp)}</b></div>
+      <div class="kpi card"><small>Laba kotor</small><b class="${d.labaKotor < 0 ? '' : ''}">${rp(d.labaKotor)}</b></div>
+      <div class="kpi card"><small>Laba bersih (estimasi)</small><b>${rp(d.labaBersih)}</b></div>
+    </div>
+    <div class="card">
+      <h3>Rincian</h3>
+      <div class="kv mt">
+        <div><span>Penjualan produk</span><span>${rp(d.penjualan)}</span></div>
+        <div><span>HPP</span><span>- ${rp(d.hpp)}</span></div>
+        <div><span>Laba kotor</span><span>${rp(d.labaKotor)}</span></div>
+        <div><span>Ongkir COD diterima</span><span>${rp(d.ongkir)}</span></div>
+        <div><span>Kas masuk manual</span><span>${rp(d.kasMasuk)}</span></div>
+        <div><span>Kas keluar manual</span><span>- ${rp(d.kasKeluar)}</span></div>
+      </div>
+      <p class="small muted mt">Laba bersih (estimasi) = laba kotor + ongkir COD + kas masuk manual − kas keluar manual.</p>
+    </div>
+    <div class="table-wrap mt"><table>
+      <thead><tr><th>Tanggal</th><th>Invoice</th><th>Nama</th><th>Varian</th><th>Total</th><th>HPP</th><th>Status</th></tr></thead>
+      <tbody>${d.orders.map(o => `<tr>
+        <td class="small">${tgl(o.ts)}</td>
+        <td><code>${esc(o.inv)}</code></td>
+        <td>${esc(o.nama)}</td>
+        <td class="small">${o.items.map(i => `${esc(i.nama)} × ${i.qty}`).join('<br>')}</td>
+        <td>${rp(o.total)}</td>
+        <td>${rp(o.items.reduce((a, i) => a + (Number(i.hppCup) || 0) * i.qty, 0))}</td>
+        <td><span class="badge ${STATUS_BADGE[o.status]}">${STATUS_LABEL[o.status]}</span></td>
+      </tr>`).join('') || '<tr><td colspan="7" class="muted">Belum ada penjualan yang dihitung pada periode ini.</td></tr>'}</tbody>
+    </table></div>`;
+}
+
+function exportLaporan() {
+  const d = laporanData();
+  const rows = [['Invoice', 'Tanggal', 'Nama', 'Varian', 'Subtotal', 'Ongkir', 'Total', 'HPP', 'Metode', 'Status']];
+  d.orders.forEach(o => rows.push([
+    o.inv, tgl(o.ts), o.nama,
+    o.items.map(i => `${i.nama} x${i.qty}`).join('; '),
+    o.subtotal, o.ongkir, o.total,
+    o.items.reduce((s, i) => s + (Number(i.hppCup) || 0) * i.qty, 0),
+    METODE_LABEL[o.metode] || o.metode,
+    STATUS_LABEL[o.status] || o.status
+  ]));
+  rows.push([]);
+  rows.push(['Tanggal Kas', 'Tipe', 'Jumlah', 'Keterangan']);
+  d.kas.forEach(k => rows.push([k.tgl, k.tipe, k.jumlah, k.ket]));
+  downloadCsv(`laporan-mello-${todayStr()}.csv`, rows);
+}
+
+function adminPembayaran() {
+  const pb = db.pembayaran;
+  return `${adminHead('Pengaturan Metode Pembayaran', 'Atur rekening transfer, QRIS resmi, Cash on Pickup, dan COD.')}
+    <div class="two-col">
+      <div class="card">
+        <h3>Transfer Bank</h3>
+        ${pb.bank.length
+          ? `<ul class="plain">${pb.bank.map((b, i) => `<li><span><b>${esc(b.bank)}</b> · ${esc(b.norek)}<br><small class="muted">a.n. ${esc(b.an)}</small></span><button class="btn btn-danger btn-sm" type="button" data-act="bankDel" data-i="${i}">Hapus</button></li>`).join('')}</ul>`
+          : '<p class="muted mt">Belum ada rekening. Tambahkan di bawah.</p>'}
+        <form id="formBank" class="form-stack mt">
+          <div class="two">
+            <div><label class="lbl">Nama bank / e-wallet *</label><input class="field" name="bank" required maxlength="40"></div>
+            <div><label class="lbl">Nomor rekening *</label><input class="field" name="norek" required maxlength="30" inputmode="numeric"></div>
+          </div>
+          <div><label class="lbl">Atas nama *</label><input class="field" name="an" required maxlength="60"></div>
+          <div><button class="btn btn-brown btn-sm" type="submit">Tambah Rekening</button></div>
+        </form>
+      </div>
+      <div class="card">
+        <h3>QRIS resmi</h3>
+        <p class="small muted mt">Unggah gambar QRIS resmi milik usaha. Jangan unggah QRIS milik pihak lain.</p>
+        ${pb.qris
+          ? `<img class="qris-preview" src="${pb.qris}" alt="QRIS yang diunggah admin"><div class="row-gap"><button class="btn btn-danger btn-sm" type="button" data-act="qrisDel">Hapus QRIS</button></div>`
+          : '<p class="warn-note mt">QRIS belum diunggah. Pelanggan tidak akan melihat QRIS sampai kamu mengunggahnya.</p>'}
+        <div class="mt">
+          <label class="lbl" for="qrisFile">Unggah QRIS (JPG/PNG, maks 1,5 MB)</label>
+          <input id="qrisFile" class="field" type="file" accept="image/*">
+        </div>
+      </div>
+    </div>
+    <div class="card mt">
+      <h3>Cash on Pickup &amp; COD</h3>
+      <form id="formPayment" class="form-stack mt">
+        <label class="check"><input type="checkbox" name="cop" ${pb.cop ? 'checked' : ''}> Aktifkan Cash on Pickup (bayar tunai saat ambil)</label>
+        <label class="check"><input type="checkbox" name="codAktif" ${pb.cod.aktif ? 'checked' : ''}> Aktifkan COD (hanya jika layanan pengantaran tersedia)</label>
+        <div class="two">
+          <div><label class="lbl">Biaya ongkir COD (Rp)</label><input class="field" type="number" min="0" step="any" name="biaya" value="${Number(pb.cod.biaya) || 0}"></div>
+          <div><label class="lbl">Area pengantaran COD</label><input class="field" name="area" maxlength="120" value="${esc(pb.cod.area || '')}"></div>
+        </div>
+        <div><button class="btn btn-brown btn-sm" type="submit">Simpan Pengaturan</button></div>
+      </form>
+    </div>`;
+}
+
+function renderAdmin(sec) {
+  const items = [['dashboard', 'Dashboard'], ['pesanan', 'Pesanan'], ['produk', 'Produk'], ['stok', 'Stok'], ['hpp', 'HPP'], ['kas', 'Kas'], ['laporan', 'Laporan'], ['pembayaran', 'Pembayaran']];
+  const views = { dashboard: adminDashboard, pesanan: adminPesanan, produk: adminProduk, stok: adminStok, hpp: adminHpp, kas: adminKas, laporan: adminLaporan, pembayaran: adminPembayaran };
+  const fn = views[sec] || views.dashboard;
+  const nav = items.map(([k, l]) => `<a class="alink ${sec === k ? 'on' : ''}" href="#/admin/${k}">${l}</a>`).join('');
+  return `<div class="admin">
+    <aside class="aside">
+      <div class="brand-a"><img src="./logo-mello.png" alt="Mello!"><div><b>Admin</b><small>Mello! Scoop Cookies</small></div></div>
+      <nav class="anav" aria-label="Menu admin">${nav}</nav>
+      <div class="aside-foot">
+        <a class="alink" href="#/">← Lihat website</a>
+        <button class="btn-link" type="button" data-act="logout">Keluar</button>
+        <p class="small">Data tersimpan di browser dan perangkat ini (localStorage).</p>
+      </div>
+    </aside>
+    <section class="main">${fn()}</section>
+  </div>`;
+}
+
+/* =====================================================
+   ADMIN: AKSI
+   ===================================================== */
+function changeStatus(id, to) {
+  const o = db.orders.find(x => x.id === id);
+  if (!o || o.status === to) return;
+  const from = o.status;
+  if (to === 'dibatalkan' && from !== 'dibatalkan') restock(o, 1);
+  else if (from === 'dibatalkan' && to !== 'dibatalkan') restock(o, -1);
+  o.status = to;
+  if (save()) { toast('Status diubah: ' + STATUS_LABEL[to]); render(); }
+}
+function deleteOrder(id) {
+  const o = db.orders.find(x => x.id === id);
+  if (!o) return;
+  if (!confirm(`Hapus pesanan ${o.inv} atas nama ${o.nama}?`)) return;
+  const wasActive = o.status !== 'dibatalkan';
+  if (wasActive) restock(o, 1);
+  db.orders = db.orders.filter(x => x.id !== id);
+  if (save()) { toast(wasActive ? 'Pesanan dihapus. Stok dikembalikan.' : 'Pesanan dihapus.'); render(); }
+}
+function deleteProduk(id) {
+  if (!confirm('Hapus produk ini? Pesanan lama tetap menyimpan datanya.')) return;
+  db.products = db.products.filter(p => p.id !== id);
+  delete cart[id];
+  saveCart();
+  if (save()) { toast('Produk dihapus.'); render(); }
+}
+function openProdukModal(id) {
+  const p = id ? findProduct(id) : null;
+  if (id && !p) return toast('Produk tidak ditemukan.');
+  openModal(`
+    <div class="modal-head"><h2>${p ? 'Edit Produk' : 'Tambah Produk'}</h2><button class="x" type="button" data-act="closeModal" aria-label="Tutup">×</button></div>
+    <form id="formProduk" class="form-stack">
+      <input type="hidden" name="id" value="${p ? esc(p.id) : ''}">
+      <div><label class="lbl">Nama produk *</label><input class="field" name="nama" required maxlength="60" value="${esc(p ? p.nama : '')}"></div>
+      <div class="two">
+        <div><label class="lbl">Harga (Rp) *</label><input class="field" type="number" name="harga" min="0" step="any" required value="${p ? Number(p.harga) || 0 : 10000}"></div>
+        <div><label class="lbl">Stok awal</label><input class="field" type="number" name="stok" min="0" step="1" value="${p ? Number(p.stok) || 0 : 0}" ${p ? 'disabled' : ''}>
+          ${p ? '<small class="muted">Ubah stok lewat menu Stok.</small>' : ''}</div>
+      </div>
+      <div><label class="lbl">Deskripsi</label><textarea class="field" name="deskripsi" rows="3" maxlength="240">${esc(p ? p.deskripsi : '')}</textarea></div>
+      <div><label class="lbl">Nama file foto</label><input class="field" name="foto" placeholder="contoh: produk-original.jpg" value="${esc(p ? p.foto : '')}"></div>
+      <div><label class="lbl">Atau unggah foto baru (opsional, maks 1,5 MB)</label><input class="field" type="file" name="fotoFile" accept="image/*"></div>
+      <label class="check"><input type="checkbox" name="aktif" ${!p || p.aktif ? 'checked' : ''}> Tampilkan di website</label>
+      <div class="modal-actions">
+        <button class="btn btn-ghost" type="button" data-act="closeModal">Batal</button>
+        <button class="btn btn-brown" type="submit">Simpan</button>
+      </div>
+    </form>`);
+}
+async function submitProduk(f) {
+  const id = fv(f, 'id');
+  const old = id ? findProduct(id) : null;
+  const nama = fv(f, 'nama').trim();
+  const harga = Math.max(0, Number(fv(f, 'harga')) || 0);
+  if (!nama) return toast('Nama produk wajib diisi.');
+  let foto = fv(f, 'foto').trim() || (old ? old.foto : '');
+  const fileEl = f.querySelector('[name="fotoFile"]');
+  const file = fileEl && fileEl.files ? fileEl.files[0] : null;
+  if (file) {
+    if (file.size > 1.5 * 1024 * 1024) return toast('Foto maksimal 1,5 MB.');
+    foto = await readFile(file);
+  }
+  const data = { nama, harga, deskripsi: fv(f, 'deskripsi').trim(), foto, aktif: fc(f, 'aktif') };
+  if (old) {
+    Object.assign(old, data);
+  } else {
+    let newId = slug(nama);
+    if (findProduct(newId)) newId += '-' + uid().slice(-4);
+    db.products.push({ id: newId, ...data, stok: Math.max(0, parseInt(fv(f, 'stok')) || 0), hpp: { bahan: [], overhead: 0 } });
+  }
+  if (save()) { closeModal(); toast(old ? 'Produk diperbarui.' : 'Produk ditambahkan.'); render(); }
+}
+function submitStok(f) {
+  db.products.forEach(p => {
+    const el = f.elements['s_' + p.id];
+    if (el) p.stok = Math.max(0, parseInt(el.value) || 0);
+  });
+  if (save()) { toast('Stok disimpan.'); render(); }
+}
+function submitHpp() {
+  const p = findProduct(hppSel);
+  if (!p) return toast('Pilih produk terlebih dahulu.');
+  readHppDom();
+  p.hpp = {
+    bahan: (hppDraft.bahan || []).filter(b => b.nama || b.pakai || b.harga).map(b => ({ nama: b.nama, pakai: b.pakai, harga: b.harga })),
+    overhead: hppDraft.overhead || 0
+  };
+  if (save()) { toast(`HPP ${p.nama} disimpan.`); render(); }
+}
+function submitKas(f) {
+  const tglVal = fv(f, 'tgl') || todayStr();
+  const tipe = fv(f, 'tipe') === 'keluar' ? 'keluar' : 'masuk';
+  const jumlah = Math.max(0, Number(fv(f, 'jumlah')) || 0);
+  const ket = fv(f, 'ket').trim();
+  if (!jumlah) return toast('Jumlah harus lebih dari 0.');
+  if (!ket) return toast('Keterangan wajib diisi.');
+  db.kas.push({ id: uid(), tgl: tglVal, tipe, jumlah, ket, ts: Date.now() });
+  if (save()) { toast('Kas dicatat.'); render(); }
+}
+function deleteKas(id) {
+  if (!confirm('Hapus catatan kas ini?')) return;
+  db.kas = db.kas.filter(k => k.id !== id);
+  if (save()) { toast('Catatan kas dihapus.'); render(); }
+}
+function submitBank(f) {
+  const bank = fv(f, 'bank').trim();
+  const norek = fv(f, 'norek').trim();
+  const an = fv(f, 'an').trim();
+  if (!bank || !norek || !an) return toast('Lengkapi nama bank, nomor rekening, dan atas nama.');
+  db.pembayaran.bank.push({ bank, norek, an });
+  if (save()) { toast('Rekening ditambahkan.'); render(); }
+}
+function deleteBank(i) {
+  if (!confirm('Hapus rekening ini?')) return;
+  db.pembayaran.bank.splice(i, 1);
+  if (save()) { toast('Rekening dihapus.'); render(); }
+}
+function submitPayment(f) {
+  db.pembayaran.cop = fc(f, 'cop');
+  db.pembayaran.cod = {
+    aktif: fc(f, 'codAktif'),
+    biaya: Math.max(0, Number(fv(f, 'biaya')) || 0),
+    area: fv(f, 'area').trim()
+  };
+  if (save()) { toast('Pengaturan pembayaran disimpan.'); render(); }
+}
+async function uploadQris(input) {
+  const file = input.files && input.files[0];
+  if (!file) return;
+  if (file.size > 1.5 * 1024 * 1024) { input.value = ''; return toast('Foto QRIS maksimal 1,5 MB.'); }
+  db.pembayaran.qris = await readFile(file);
+  if (save()) { toast('QRIS berhasil diunggah.'); render(); }
+}
+
+/* =====================================================
+   HPP: pilih produk
+   ===================================================== */
+function hppSelectChanged(val) {
+  hppSel = val;
+  hppDraft = null;
+  render();
+}
+
+/* =====================================================
+   LOGIN ADMIN
+   ===================================================== */
+function doLogin() {
+  const u = $('#lUser').value.trim();
+  const p = $('#lPass').value;
+  if (u === ADMIN.user && p === ADMIN.pass) {
+    sessionStorage.setItem(SESSION_KEY, '1');
+    location.hash = '#/admin/dashboard';
+    render();
+  } else {
+    const err = $('#loginErr');
+    if (err) err.hidden = false;
+  }
+}
+
+/* =====================================================
+   RENDER & ROUTING
+   ===================================================== */
+function afterRender() {
+  refreshCart();
+  updateHppPreview();
+}
+function render() {
+  const raw = location.hash.replace(/^#\/?/, '');
+  const parts = raw.split('/').filter(Boolean).map(s => { try { return decodeURIComponent(s); } catch (e) { return s; } });
+  const [a, b] = parts;
+  const app = $('#app');
+  if (a === 'admin') {
+    app.innerHTML = isAdmin() ? renderAdmin(b || 'dashboard') : loginPage();
+    afterRender();
+    return;
+  }
+  let html;
+  switch (a) {
+    case 'tentang': html = publicShell('tentang', pageTentang()); break;
+    case 'produk': html = publicShell('produk', pageProduk()); break;
+    case 'pesan': html = publicShell('pesan', pagePesan()); break;
+    case 'konfirmasi': html = pageKonfirmasi(b); break;
+    case 'kontak': html = publicShell('kontak', pageKontak()); break;
+    default: html = publicShell('home', pageHome());
+  }
+  app.innerHTML = html;
+  afterRender();
+}
+
+/* =====================================================
+   EVENT (delegasi)
+   ===================================================== */
+document.addEventListener('click', e => {
+  if (e.target.id === 'modalBg') return closeModal();
+  const t = e.target.closest('[data-act]');
+  if (!t) return;
+  const act = t.dataset.act;
+  const id = t.dataset.id;
+  switch (act) {
+    case 'menu': $('#mnav').classList.toggle('open'); break;
+    case 'qty': changeQty(id, Number(t.dataset.d)); break;
+    case 'copy': copyText(t.dataset.val); break;
+    case 'logout': sessionStorage.removeItem(SESSION_KEY); location.hash = '#/admin'; render(); break;
+    case 'closeModal': closeModal(); break;
+    case 'addProduk': openProdukModal(); break;
+    case 'editProduk': openProdukModal(id); break;
+    case 'delProduk': deleteProduk(id); break;
+    case 'delOrder': deleteOrder(id); break;
+    case 'delKas': deleteKas(id); break;
+    case 'bankDel': deleteBank(Number(t.dataset.i)); break;
+    case 'qrisDel': db.pembayaran.qris = ''; if (save()) { toast('QRIS dihapus.'); render(); } break;
+    case 'hppAdd': readHppDom(); if (!hppDraft) hppInit(); hppDraft.bahan.push({ nama: '', pakai: 0, harga: 0 }); render(); break;
+    case 'hppDel': readHppDom(); if (hppDraft) hppDraft.bahan.splice(Number(t.dataset.i), 1); render(); break;
+    case 'exportCsv': exportLaporan(); break;
+  }
+});
+
+document.addEventListener('submit', e => {
+  const f = e.target;
+  const fid = f && f.getAttribute ? f.getAttribute('id') : '';
+  if (!fid) return;
+  e.preventDefault();
+  switch (fid) {
+    case 'formLogin': doLogin(); break;
+    case 'formPesan': submitPesan(f); break;
+    case 'formProduk': submitProduk(f); break;
+    case 'formStok': submitStok(f); break;
+    case 'formHpp': submitHpp(); break;
+    case 'formKas': submitKas(f); break;
+    case 'formBank': submitBank(f); break;
+    case 'formPayment': submitPayment(f); break;
+  }
+});
+
+document.addEventListener('change', e => {
+  const t = e.target;
+  if (t.name === 'metode') return renderSummary();
+  if (t.dataset && t.dataset.statusId) return changeStatus(t.dataset.statusId, t.value);
+  if (t.id === 'fStatus') { adminFilter = t.value; return render(); }
+  if (t.id === 'reportPeriod') { reportPeriod = t.value; return render(); }
+  if (t.id === 'hppSel') return hppSelectChanged(t.value);
+  if (t.id === 'qrisFile') return uploadQris(t);
+});
+
+document.addEventListener('input', e => {
+  if (e.target.closest && e.target.closest('#formHpp')) updateHppPreview();
+});
+
+window.addEventListener('hashchange', () => { render(); window.scrollTo(0, 0); });
+
+render();
+})();
+</script>
+</body>
+</html>
